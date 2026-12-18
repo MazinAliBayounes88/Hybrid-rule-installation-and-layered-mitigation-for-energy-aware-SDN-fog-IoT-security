@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{S2 against the strongest of 18 stricter baselines (rate limiters, token buckets, source ACL).}
+\label{tab:baselines}
+\begin{tabular}{llrrrc}
+\toprule
+Scenario & Best baseline (lowest mean EDSP) & EDSP S2 & EDSP best & S2 / best & 95\% interval \\
+\midrule
+Normal & hybrid, rate limit $1\times$ & 4.72 & 4.72 & 1.000 & [1.000, 1.000] \\
+Flash crowd & hybrid, rate limit $1\times$ & 5.12 & 5.12 & 1.000 & [1.000, 1.000] \\
+DDoS, spoofed & hybrid, token bucket $1.5\times$ & 6.88 & 6.91 & 0.996 & [0.986, 1.006] \\
+DDoS, botnet & hybrid, token bucket $1.5\times$ & 4.78 & 6.92 & 0.690$^{\downarrow}$ & [0.684, 0.698] \\
+DDoS, pulsing & hybrid, token bucket $1.5\times$ & 4.92 & 6.18 & 0.807$^{\downarrow}$ & [0.763, 0.832] \\
+DDoS, random port & hybrid, rate limit $1\times$ & 4.72 & 4.72 & 1.000 & [1.000, 1.000] \\
+Brute force & hybrid, source ACL & 4.77 & 4.77 & 1.000 & [1.000, 1.000] \\
+Port scan & hybrid, rate limit $1\times$ & 4.72 & 4.72 & 1.000 & [1.000, 1.000] \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize The best baseline is chosen per scenario on the same seeds among 18 candidates (E16 and E2), which favours the baseline. A ratio of exactly 1.000 means S2 and the best baseline take identical decisions in that scenario (no mitigation is triggered, or the source ACL is sufficient).}
+\end{table}

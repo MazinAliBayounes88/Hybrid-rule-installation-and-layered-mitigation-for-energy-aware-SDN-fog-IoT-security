@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Which design choice carries the gain: factorial main effects.}
+\label{tab:factorial}
+\begin{tabular}{lcccc}
+\toprule
+Scenario & Hybrid vs reactive & Layered vs uniform & Guard on vs off & Mode $\times$ mitigation \\
+\midrule
+Normal & 0.378$^{\downarrow}$ & 1.000 & 1.000 & 1.000 \\
+Flash crowd & 0.318$^{\downarrow}$ & 1.000 & 1.000 & 1.000 \\
+DDoS, spoofed & 1.061 & 0.657$^{\downarrow}$ & 0.386$^{\downarrow}$ & 0.871$^{\downarrow}$ \\
+DDoS, botnet & 0.622$^{\downarrow}$ & 0.307$^{\downarrow}$ & 0.386$^{\downarrow}$ & 1.562$^{\uparrow}$ \\
+DDoS, pulsing & 1.599$^{\uparrow}$ & 0.572$^{\downarrow}$ & 0.186$^{\downarrow}$ & 1.088$^{\uparrow}$ \\
+DDoS, random port & 0.273$^{\downarrow}$ & 0.768$^{\downarrow}$ & 1.000 & 1.192$^{\uparrow}$ \\
+Brute force & 0.352$^{\downarrow}$ & 0.590$^{\downarrow}$ & 1.000 & 1.166$^{\uparrow}$ \\
+Port scan & 0.293$^{\downarrow}$ & 0.659$^{\downarrow}$ & 1.000 & 1.619$^{\uparrow}$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Multiplicative effect on EDSP of switching a factor on, in the 2$\times$2$\times$2 design \{reactive, hybrid\} $\times$ \{uniform, layered\} $\times$ \{guard off, on\}, with the ML stack (XGBoost, PPO, LSTM) fixed; geometric mean over 30 seeds. $^{\downarrow}$ 95\% interval below 1 (factor helps), $^{\uparrow}$ above 1 (factor hurts). 1.000 means no effect: the factor is inactive in that scenario.}
+\end{table}

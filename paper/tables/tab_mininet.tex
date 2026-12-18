@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Mininet predicates, fixed before the runs. All nine hold.}
+\label{tab:mininet}
+\begin{tabular}{lp{7.3cm}p{4.0cm}l}
+\toprule
+ID & Predicate & Measured (left vs.\ right of the comparison) & Holds \\
+\midrule
+M1 & Packet-in rate at the controller, spoofed flood, no mitigation: reactive $>5\times$ hybrid & 4030 vs.\ 150 per s & yes \\
+M2 & Switch table entries, spoofed flood, no mitigation: reactive $>5\times$ hybrid & 12100 vs.\ 9 entries & yes \\
+M3 & Benign first-packet delay p95, spoofed flood: reactive $>$ hybrid (ms) & 910 vs.\ 0.876 ms & yes \\
+M4 & No detector firing in the normal scenario, either mode & 0 detections & yes \\
+M5 & Source ACL: finds botnet sources, blind to spoofed sources & 38 of 50 botnet sources; 0 spoofed & yes \\
+M6 & Botnet, hybrid: layered lets through $<70\%$ of the unmitigated attack & 0.038 vs.\ 1.00 & yes \\
+M7 & Spoofed, hybrid: layered meter lets through $<70\%$ of the unmitigated attack & 0.037 vs.\ 1.00 & yes \\
+M8 & Spoofed, hybrid: uniform drop serves fewer benign sessions than layered & 0.454 vs.\ 0.711 & yes \\
+M9 & Flash crowd, hybrid: any mitigation costs benign service (no crowd/flood discrimination) & 0.475 vs.\ 1.00 & yes \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize M3 treats ``no first packet answered'' as an infinite delay; this rule was added after the first quick run, in which that case occurred, and is disclosed here. Each value is the mean over three repetitions.}
+\end{table*}

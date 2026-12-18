@@ -1,0 +1,9 @@
+# Exact versions of the NUMERICAL stack under which `make reanalyze` reproduced all 69 shipped tables bit-for-bit
+# (the same versions as the run host of the FULL simulation; Python 3.13).
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+simpy==4.1.2
+# not numerically relevant for the tables (tested with these):
+matplotlib==3.11.2
+pyarrow==26.0.1

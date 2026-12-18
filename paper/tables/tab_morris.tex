@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Most influential constants (Morris $\mu^{*}$ on $\log_{10}R$; Sobol total index for design B).}
+\label{tab:morris}
+\begin{tabular}{rlrlrr}
+\toprule
+Rank & Design A & $\mu^{*}$ & Design B & $\mu^{*}$ & Sobol $S_T$ \\
+\midrule
+1 & rule installation time & 0.420 & rule installation time & 0.526 & 0.85 \\
+2 & uniform drop fraction & 0.373 & orchestration margin & 0.081 & 0.02 \\
+3 & controller service rate & 0.349 & uniform drop fraction & 0.069 & 0.01 \\
+4 & fog capacity multiplier & 0.237 & flash-crowd multiplier & 0.057 & 0.03 \\
+5 & packet-in capacity & 0.231 & attack multiplier & 0.042 & 0.00 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Sobol indices at $N=64$ have bootstrap intervals that include 0 for the first-order index; $S_T$ for rule installation time is 0.85 with interval [0.63, 1.11] and should be read as ``dominant'', not as a precise share.}
+\end{table}

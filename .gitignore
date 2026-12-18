@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.pt
+*.pkl
+*.log
+.DS_Store
+# anything a re-simulation writes next to the shipped results
+state/
+results/*_scratch/
+results/FULL_data-full/csv/E14_parts/
+# datasets and secrets must never be committed
+data/
+datasets/
+kaggle.json
+.env

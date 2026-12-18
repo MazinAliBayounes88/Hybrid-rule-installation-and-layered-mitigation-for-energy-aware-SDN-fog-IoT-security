@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Post-hoc hypotheses E15--E18: decision rules were fixed before the runs; verdicts are produced by code.}
+\label{tab:verdicts}
+\begin{tabular}{lp{4.4cm}p{5.8cm}l}
+\toprule
+ID & Claim & Evidence (from the data) & Verdict \\
+\midrule
+PH1 & ML orchestration gain survives against a tuned non-ML policy (margin 0) & S3 better in 7/8 scenarios, worse in 1/8; median ratio 0.986 & \textbf{gain survives} \\
+PH2 & S4 is not a bound of S3, while S4b is & S3 significantly better than S4 in 7/8 scenarios, than S4b in 0/8 & \textbf{as stated} \\
+PH3a & Hybrid installation lowers EDSP in the 2$\times$2$\times$2 matrix & CI below 0 in 6/8, above 0 in 1/8; median factor on EDSP 0.365 & \textbf{supported} \\
+PH3b & Layered mitigation lowers EDSP in the matrix & CI below 0 in 6/8, above 0 in 0/8; median factor on EDSP 0.658 & \textbf{supported} \\
+PH3c & Standing guard lowers EDSP in the matrix & CI below 0 in 3/8, above 0 in 0/8; median factor on EDSP 1.000 & \textbf{not supported} \\
+PH4 & S2 beats the best of 18 stricter baselines & S2 better than the best baseline in 2/8 scenarios, worse in 0/8; baselines that win at least once: none & \textbf{not supported} \\
+PH5A & S2 $<$ non-ML S1 under all assumed constants jointly varied & min $P$ over scenarios 1.000 (CI lo 1.000); P(all scenarios) 1.000; comparator S1n & \textbf{robust} \\
+PH5B & S2 $<$ trained S1 under the 9 ML-safe constants varied & min $P$ over scenarios 1.000 (CI lo 1.000); P(all scenarios) 1.000; comparator S1 & \textbf{robust} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize PH3c and PH4 are reported as not supported although the factor and the baseline comparison are informative in some scenarios (Section~\ref{sec:res-factorial}, Section~\ref{sec:res-baselines}).}
+\end{table*}

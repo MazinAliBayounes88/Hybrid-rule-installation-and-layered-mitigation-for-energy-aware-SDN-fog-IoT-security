@@ -1,0 +1,35 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Experiment programme. E1--E14 were pre-registered before the full run; E15--E18 were designed after the E1--E14 results had been read, with the decision rules and code hash fixed before any E15--E18 row existed.}
+\label{tab:experiments}
+\begin{tabular}{lp{7.4cm}lr}
+\toprule
+ID & What is varied & Status & Rows \\
+\midrule
+E1 & Rule-installation mode (reactive{,} proactive{,} hybrid) & pre-registered & 720 \\
+E2{,} E2b & Mitigation (none{,} ACL{,} uniform{,} layered{,} oracle) and standing guard & pre-registered & 4{,}440 \\
+E3 & Scale{,} polling period{,} flow-table size & pre-registered & 1{,}680 \\
+E4a & Six end-to-end systems S0--S4 & pre-registered & 1{,}440 \\
+E4b & Shapley decomposition of the ML components & pre-registered & 4{,}200 \\
+E5 & Cross-dataset detector transfer (F1 matrix) & pre-registered & 18 (pair rows) \\
+E6 & One-at-a-time sensitivity grid & pre-registered & 2{,}400 \\
+E7 & Load balancing and node activation on mixed fleets & pre-registered & 2{,}520 \\
+E8 & Multi-layer encryption cost & pre-registered & 2{,}490 \\
+E9 & Energy attributable to attacks and to defence & pre-registered & 4{,}320 \\
+E10 & Detector operating point transferred across datasets & pre-registered & 1{,}620 \\
+E11 & Adaptive versus fixed polling & pre-registered & 1{,}920 \\
+E12 & Azure Functions workload & pre-registered & 1{,}920 \\
+E13 & Identity spoofing (forged host bindings) & pre-registered & 2{,}610 \\
+E14 & HABCO and CL-MLSP re-implementations & pre-registered & 2{,}310 \\
+E15 & Controls: tuned non-ML policy{,} oracle with ML{,} 2$\times$2$\times$2 matrix & post-hoc & 2{,}160 \\
+E16 & Stronger baselines: per-source rate limit{,} token bucket & post-hoc & 2{,}400 \\
+E17 & Global sensitivity{,} design A (23 constants) & post-hoc & 29{,}440 \\
+E18 & Global sensitivity{,} design B (9 ML-safe constants) & post-hoc & 12{,}864 \\
+\midrule
+Mininet & Control-plane validation (4 scenarios $\times$ 2 modes $\times$ 4 mitigations $\times$ 3 repetitions) & qualitative, predicates fixed first & 96 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Rows are simulation runs (one seed of one design cell). Pre-registered E1--E14 (excluding E5): 34{,}590 rows; post-hoc E15--E18: 46{,}864 rows. Seeds 101--130 ($n=30$) for E1--E16; E17 and E18 use one seed per design row.}
+\end{table}

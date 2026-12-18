@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Outcome of the 85 pre-registered tests, by family. Positive means the predicted direction with $p_{\mathrm{Holm}}<0.05$ (or the stated descriptive threshold). }
+\label{tab:prereg}
+\begin{tabular}{llp{6.4cm}rrrrr}
+\toprule
+Family & Exp. & Claim & Tests & Positive & Opposite & Inconcl. & Not supp. \\
+\midrule
+H1 & E1 & Hybrid vs reactive/proactive: controller load, goodput, leak & 4 & 3 & 1 & 0 & 0 \\
+H2 & E2 & Layered vs uniform mitigation; standing guard & 6 & 6 & 0 & 0 & 0 \\
+H3 & E4a & S2 vs S1 (8 scenarios); S3 vs S2 (8 scenarios) & 16 & 16 & 0 & 0 & 0 \\
+H4 & E4b & Shapley effect of detector, forecaster, orchestrator & 6 & 5 & 0 & 1 & 0 \\
+H5 & E6 & S2 $<$ S1 robust to a one-at-a-time grid & 1 & 1 & 0 & 0 & 0 \\
+H7 & E7 & Load balancing and node activation order & 7 & 4 & 2 & 0 & 1 \\
+H8 & E8 & Encryption energy ordering and overhead & 3 & 3 & 0 & 0 & 0 \\
+H9 & E9 & Attack energy cut by a detector; defence share $<10\%$ & 19 & 16 & 0 & 3 & 0 \\
+H10 & E10 & Operating point of another dataset costs EDSP & 3 & 2 & 1 & 0 & 0 \\
+H11 & E11 & Adaptive polling vs fixed polling & 4 & 1 & 3 & 0 & 0 \\
+H12 & E12 & S2 $<$ S1 under Azure Functions workloads & 1 & 1 & 0 & 0 & 0 \\
+H13 & E5 & Cross-dataset false-positive rate rises & 1 & 0 & 0 & 0 & 1 \\
+H14 & E13 & Identity spoofing: ACL, hybrid mode, detectors & 6 & 6 & 0 & 0 & 0 \\
+H15 & E14 & HABCO feature selection; CL-MLSP-style detector & 8 & 2 & 0 & 4 & 2 \\
+\midrule
+\multicolumn{3}{l}{All} & 85 & 66 & 7 & 8 & 4 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Opposite: significant in the other direction (H1b goodput, H7 two fleets, H10 one dataset, H11 three of four polling tests). Inconclusive: not significant (H9 random-port, H15a--d). Not supported or not valid: H7c (87\% of load points within 1\% of the optimum, threshold 95\%), H13 (67\% of pairs, threshold 75\%), H15e, H15g. Test-by-test verdicts: \texttt{results/tables/HYPOTHESES.csv}.}
+\end{table*}

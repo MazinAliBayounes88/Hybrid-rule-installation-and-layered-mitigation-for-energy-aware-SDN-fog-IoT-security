@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Size of the machine-learning gain. Against S2 (margin 0.15) it is 2--14\%; against a tuned non-ML policy (margin 0) it nearly vanishes.}
+\label{tab:ml}
+\begin{tabular}{lccccc}
+\toprule
+Scenario & S3/S2 & S3/S2b$_{0.05}$ & S3/S2b$_{0}$ & S3/S4 & S3/S4b \\
+\midrule
+Normal & 0.875$^{\downarrow}$ & 0.935$^{\downarrow}$ & 0.988$^{\downarrow}$ & 0.875$^{\downarrow}$ & 1.000 \\
+Flash crowd & 0.976$^{\downarrow}$ & 1.007 & 1.037$^{\uparrow}$ & 0.976$^{\downarrow}$ & 1.000 \\
+DDoS, spoofed & 0.856$^{\downarrow}$ & 0.906$^{\downarrow}$ & 0.928$^{\downarrow}$ & 1.249$^{\uparrow}$ & 1.427$^{\uparrow}$ \\
+DDoS, botnet & 0.876$^{\downarrow}$ & 0.933$^{\downarrow}$ & 0.984$^{\downarrow}$ & 0.887$^{\downarrow}$ & 1.013$^{\uparrow}$ \\
+DDoS, pulsing & 0.875$^{\downarrow}$ & 0.924$^{\downarrow}$ & 0.972$^{\downarrow}$ & 0.913$^{\downarrow}$ & 1.043$^{\uparrow}$ \\
+DDoS, random port & 0.875$^{\downarrow}$ & 0.935$^{\downarrow}$ & 0.987$^{\downarrow}$ & 0.875$^{\downarrow}$ & 0.999 \\
+Brute force & 0.876$^{\downarrow}$ & 0.934$^{\downarrow}$ & 0.986$^{\downarrow}$ & 0.886$^{\downarrow}$ & 1.013$^{\uparrow}$ \\
+Port scan & 0.875$^{\downarrow}$ & 0.934$^{\downarrow}$ & 0.986$^{\downarrow}$ & 0.875$^{\downarrow}$ & 1.000 \\
+\midrule
+Median over scenarios & 0.875 & 0.934 & 0.986 & 0.886 & 1.006 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Geometric-mean ratio of EDSP, first system over second ($n=30$ seeds, paired). $^{\downarrow}$ the 95\% bootstrap interval lies below 1 (S3 better); $^{\uparrow}$ above 1 (S3 worse); no mark: interval includes 1. S2 has the analytic safety margin 0.15; S2b$_{m}$ is the same non-ML policy with margin $m$. Full intervals are in \texttt{results/tables/POST\_effects.csv}.}
+\end{table}

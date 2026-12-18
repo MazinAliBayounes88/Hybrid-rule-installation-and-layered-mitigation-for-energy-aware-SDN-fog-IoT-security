@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper (and this repository)."
+title: "Hybrid reactive-proactive SDN flow-table installation for energy-delay-security efficient fog computing: simulator, pre-registered experiments and Mininet validation"
+type: software
+version: "v1.0-FULL"
+date-released: "2026-12-16"
+authors:
+  - given-names: "Mazen"
+    family-names: "[Family name]"          # TODO: fill in
+    orcid: "https://orcid.org/0009-0001-9478-3901"
+    affiliation: "[Affiliation]"           # TODO: fill in
+# repository-code: "(link)"               # TODO: GitHub URL once the repository exists
+# doi: "10.5281/zenodo.XXXXXXX"           # optional: after archiving a release on Zenodo
+# license: "MIT"                          # TODO: only after you have chosen a licence (see LICENSE_CHOICE.md)
+abstract: "Hybrid fluid / discrete-event SDN-fog simulator, 46,864 pre-registered and post-hoc simulation rows (30 seeds), analysis scripts, and a Mininet + Open vSwitch + OS-Ken emulation of the packet-in and flow-table mechanisms."
+keywords: [SDN, OpenFlow, fog computing, energy efficiency, DDoS, IP spoofing, flow-table, simulation, Mininet, pre-registration]

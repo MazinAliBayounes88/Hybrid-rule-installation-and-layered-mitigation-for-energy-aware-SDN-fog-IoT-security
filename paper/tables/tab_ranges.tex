@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Assumed constants varied in the global sensitivity analysis (E17, E18). The ranges are the author's judgement, not data.}
+\label{tab:ranges}
+\begin{tabular}{llrrlrl}
+\toprule
+Name & Meaning & Low & High & Scale & Nominal & Varied in E18 \\
+\midrule
+\texttt{t\_install} & rule installation time (s) & 0.005 & 0.2 & log & 0.02 & yes \\
+\texttt{rtt} & switch--controller round trip (s) & 0.0005 & 0.01 & log & 0.002 & no \\
+\texttt{t\_wake} & fog node wake-up time (s) & 0.5 & 10 & log & 2 & no \\
+\texttt{mu\_c} & controller service rate (msg/s) & 2000 & 12000 & log & 6000 & no \\
+\texttt{pin\_cap} & packet-in capacity (msg/s) & 1000 & 10000 & log & 4000 & no \\
+\texttt{buf\_c} & controller buffer (msg) & 750 & 6000 & log & 3000 & no \\
+\texttt{sample\_rate} & sampling rate of unmatched flows & 0.01 & 0.2 & log & 0.05 & no \\
+\texttt{punt\_meter} & meter on packets sent to the controller (pkt/s) & 600 & 9600 & log & 2400 & no \\
+\texttt{K} & flow-table capacity (entries) & 4000 & 64000 & log & 16000 & no \\
+\texttt{tau\_idle} & idle timeout (s) & 2.5 & 20 & log & 10 & no \\
+\texttt{poll} & statistics polling period (s) & 0.5 & 10 & log & 2 & no \\
+\texttt{mod\_rate} & flow-mod rate (msg/s) & 500 & 8000 & log & 2000 & yes \\
+\texttt{uniform\_f} & uniform drop fraction & 0.3 & 0.9 & lin & 0.7 & yes \\
+\texttt{meter\_k} & meter threshold factor & 1.1 & 3 & lin & 1.5 & yes \\
+\texttt{guard\_k} & guard meter factor & 1.2 & 4 & lin & 2 & yes \\
+\texttt{margin} & orchestration safety margin & 0 & 0.5 & lin & 0.15 & yes \\
+\texttt{atk\_mult} & attack intensity multiplier & 0.25 & 1.5 & log & 1 & yes \\
+\texttt{n\_bots} & number of botnet sources & 10 & 200 & log & 50 & yes \\
+\texttt{flash\_mult} & flash-crowd multiplier & 1.2 & 4 & lin & 2 & yes \\
+\texttt{cap\_mult} & fog capacity multiplier & 0.6 & 1.6 & log & 1 & no \\
+\texttt{p\_idle} & idle power of a fog node (W) & 2.5 & 10 & log & 5 & no \\
+\texttt{pmax\_ratio} & peak-to-idle power ratio & 1.5 & 6 & log & 3 & no \\
+\texttt{p\_sleep} & sleep power (W) & 0.1 & 1.5 & log & 0.5 & no \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize ``Varied in E18'': the constant can be changed without retraining the learned components. Source: post-hoc plan, \texttt{docs/P2\_POSTHOC\_PLAN\_FULL.md}.}
+\end{table}

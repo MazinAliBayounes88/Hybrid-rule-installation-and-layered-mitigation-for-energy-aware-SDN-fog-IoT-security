@@ -1,0 +1,19 @@
+# Core (enough for: verify, reanalyze, tests, paper tables/figures, Mininet-result analysis)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+simpy>=4.1
+matplotlib>=3.8
+pyarrow>=15
+
+# Only to RE-SIMULATE from scratch (experiments E1-E18 with the learned components S3 / S4b)
+scikit-learn>=1.5
+xgboost>=2.1
+torch>=2.3            # CPU build is enough
+stable-baselines3>=2.3
+kagglehub>=0.3        # fetches the public datasets (see docs/DATA_LINKS.md); no API key is stored in this repository
+
+# Only to RE-RUN the Mininet emulation (Linux, root) -- NOT pip-installable on their own:
+#   sudo apt install mininet openvswitch-switch iproute2 iperf3 iputils-ping net-tools hping3 netcat-openbsd socat ethtool
+#   pip install os-ken
+# The versions that produced the shipped results are listed in README.md (Environment).

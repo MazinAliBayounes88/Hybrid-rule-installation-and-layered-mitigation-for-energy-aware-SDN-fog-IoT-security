@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{End-to-end EDSP of the six systems and the oracle-with-ML reference (E4a, E15).}
+\label{tab:headline}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Scenario & S0 & S1 & S2 & S2a & S3 & S4 & S4b \\
+\midrule
+Normal & 14.3 & 10.9 & 4.72 & 4.72 & \textbf{4.13} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+Flash crowd & 17.8 & 15.7 & 5.12 & 5.12 & \textbf{5.00} & \textcolor{gray}{5.12} & \textcolor{gray}{5.00} \\
+DDoS, spoofed & 18.4 & 19.7 & 6.88 & 46.6 & \textbf{5.89} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+DDoS, botnet & 31.0 & 51.0 & 4.78 & 28.8 & \textbf{4.18} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+DDoS, pulsing & 22.9 & 23.7 & 4.92 & 169 & \textbf{4.31} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+DDoS, random port & 18.4 & 19.7 & 4.72 & 4.72 & \textbf{4.13} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+Brute force & 33.1 & 20.1 & 4.77 & 4.77 & \textbf{4.18} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+Port scan & 42.8 & 21.4 & 4.72 & 4.72 & \textbf{4.13} & \textcolor{gray}{4.72} & \textcolor{gray}{4.13} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Mean EDSP over 30 seeds (J$\cdot$s, lower is better). Bold: best deployable system (S0--S3) per scenario. Grey: S4 and S4b use an oracle that knows the attacker identities and are reference points, not deployable systems. S4 keeps the analytic orchestration and is not a lower bound of S3; S4b adds the learned orchestration and is.}
+\end{table}

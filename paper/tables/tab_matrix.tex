@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Mean EDSP (J$\cdot$s) in the eight cells of the 2$\times$2$\times$2 matrix, learned components fixed (E15, E4a).}
+\label{tab:matrix}
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Mode & Mitigation & Guard & Normal & Flash & Spoof. & Botnet & Pulsing & Rand. & Brute & Scan \\
+\midrule
+reactive (= S1) & uniform & off & 10.9 & 15.7 & 19.7 & 51.0 & 23.7 & 19.7 & 20.1 & 21.4 \\
+reactive & uniform & on & 10.9 & 15.7 & 19.7 & 39.7 & 20.1 & 19.7 & 20.1 & 21.4 \\
+reactive & layered & off & 10.9 & 15.7 & 13.9 & 11.1 & 12.2 & 13.9 & 11.0 & 11.1 \\
+reactive & layered & on & 10.9 & 15.7 & 13.9 & 11.0 & 11.7 & 13.9 & 11.0 & 11.1 \\
+\midrule
+hybrid & uniform & off & \textbf{4.13} & \textbf{5.00} & 70.1 & 70.1 & 215 & 4.92 & 6.56 & 4.93 \\
+hybrid & uniform & on & \textbf{4.13} & \textbf{5.00} & 7.77 & 7.77 & 5.92 & 4.92 & 6.56 & 4.93 \\
+hybrid & layered & off & \textbf{4.13} & \textbf{5.00} & 35.1 & 18.8 & 106 & \textbf{4.13} & \textbf{4.18} & \textbf{4.13} \\
+hybrid (= S3) & layered & on & \textbf{4.13} & \textbf{5.00} & \textbf{5.89} & \textbf{4.18} & \textbf{4.31} & \textbf{4.13} & \textbf{4.18} & \textbf{4.13} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize Mean over 30 seeds; bold: lowest in the scenario. Scenario columns: normal, flash crowd, DDoS spoofed, botnet, pulsing, random port, brute force, port scan. Hybrid installation helps only together with the guard: without it the hybrid cell is worse than its reactive twin under spoofed, botnet and pulsing floods.}
+\end{table*}

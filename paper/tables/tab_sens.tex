@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Global sensitivity of the S2-versus-S1 conclusion to the assumed constants.}
+\label{tab:sens}
+\begin{tabular}{lcccc}
+\toprule
+Scenario & \multicolumn{2}{c}{Design A (23 constants)} & \multicolumn{2}{c}{Design B (9 ML-safe constants)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & median $R$ & worst $R$ & median $R$ & worst $R$ \\
+\midrule
+Normal & 0.261 & 0.599 & 0.365 & 0.662 \\
+Flash crowd & 0.171 & 0.574 & 0.249 & 0.641 \\
+DDoS, spoofed & 0.183 & 0.982 & 0.339 & 0.645 \\
+DDoS, botnet & 0.082 & 0.527 & 0.110 & 0.450 \\
+DDoS, pulsing & 0.120 & 0.803 & 0.200 & 0.601 \\
+DDoS, random port & 0.106 & 0.506 & 0.208 & 0.447 \\
+Brute force & 0.113 & 0.354 & 0.169 & 0.419 \\
+Port scan & 0.094 & 0.436 & 0.148 & 0.408 \\
+\midrule
+All scenarios & 0.113 & 0.982 & 0.207 & 0.662 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\scriptsize $R=$ EDSP(S2)/EDSP(comparator); $R<1$ means S2 is better. Design A compares S2 with a non-ML reactive twin of the earlier pipeline and varies 1600 joint draws of all 23 assumed constants; design B compares S2 with the trained earlier pipeline S1 and varies 704 joint draws of the 9 constants that the learned components were not trained against. $P(R<1)$ over all draws and scenarios: 1.000 (A) and 1.000 (B). Ranges are the author's judgement (Appendix~\ref{app:ranges}).}
+\end{table}
