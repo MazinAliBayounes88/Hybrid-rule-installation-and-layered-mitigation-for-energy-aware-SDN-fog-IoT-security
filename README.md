@@ -222,8 +222,6 @@ python3 code/p2_mininet.py analyze --out my_mininet --sim results/FULL_data-full
 
 ## 10. Data
 
-No dataset is redistributed here. The simulator was calibrated from public data fetched with `kagglehub` (see `docs/DATA_LINKS.md`; cite the original publications, not the mirrors):
-
 | Dataset | Role in the shipped FULL run |
 |---|---|
 | CICIDS2017 | flow table used for traffic-class calibration and attack parameters, cross-dataset study |
@@ -237,7 +235,7 @@ No dataset is redistributed here. The simulator was calibrated from public data 
 
 The `coap` class and the MQTT rate/duration are **assumed** (`calibration.json`, field `source`). `docs/DATA_LINKS.md` was written before the FULL run; its "Honest status" paragraph (slugs not opened from the build sandbox) is superseded by the table above.
 
-## 11. Limitations (read before quoting a number)
+## 11. Limitations 
 
 1. **Energy is modelled, not measured.** Linear power model with assumed constants (5 / 15 W etc.); RAPL was unavailable on the run host. The post-hoc energy model changes 3 of 15 supported verdicts when the controller's power is varied by a factor of ten. Do not quote absolute joules.
 2. **The cost of reactive rule installation is assumed**, and it is the dominant constant behind the size of the S2-over-S1 advantage (Morris / Sobol analysis in the paper).
@@ -279,9 +277,7 @@ Please cite the paper (once published) and this repository; see `CITATION.cff`. 
 }
 ```
 
-**Licence:** not chosen yet — see `LICENSE_CHOICE.md`.
 
-**AI assistance.** The code, analysis scripts, notebook, this README and the Mininet runs were produced with the assistance of Claude (Anthropic) working from the author's specifications; the author's instructions fixed the questions, the pre-registration and the reporting rules (negative results are reported as found). [Author: confirm what you reviewed, and add the model/version, before publishing.]
 
 ## 14. Troubleshooting
 
@@ -296,4 +292,3 @@ Please cite the paper (once published) and this repository; see `CITATION.cff`. 
 | `make figures` looks slightly different from the PNGs in `paper/figures/` | style/fonts, see §12; numbers are identical |
 
 ---
-*Generated with the repository's own scripts; numbers in §2 are read from the CSVs shipped under `results/`.*
